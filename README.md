@@ -1,37 +1,36 @@
 ![Joel Gouvêa · Applied AI Engineer](./banner.png)
 
-I’m an applied AI engineer and founder of [Jato](https://jatohub.com). I build AI agents and the backend services that connect them to scheduling, finance and operations systems.
+I’m Joel, founder and lead engineer at [Jato](https://jatohub.com). I build AI agents and the backend services that connect them to the systems people use every day, from a clinic’s appointment calendar to an industrial team’s SAP environment.
 
-| 30+ companies | 10 clinics | 10,000+ messages/month |
-| :--- | :--- | :--- |
-| AI, CRM and automation projects | Connected to one scheduling workflow | Handled by our WhatsApp infrastructure |
+**Brazil (UTC−3)** · Open to remote engineering roles · [Get in touch](mailto:joel02neto@gmail.com)
 
 ## Selected work
 
-### MCP server for Jato’s ERP and CRM
+At Jato, my team and I have delivered AI, automation and CRM projects for **30+ companies**. Our WhatsApp infrastructure handles **10,000+ messages per month**.
 
-I built a **Model Context Protocol (MCP) server** that lets AI agents query project, sales and finance records and update them through tools exposed by our internal platform.
+### An MCP server for our ERP and CRM
 
-### Appointment scheduling across 10 dental clinics
+I built a **Model Context Protocol (MCP) server** for Jato’s internal platform. It gives agents tools to look up and update project, sales and finance records through the same system our team uses to run the business.
 
-I integrated a WhatsApp agent with the clinics’ existing ERP. The agent checks live availability at the selected clinic and books the appointment. A central team reviews bookings, handles exceptions and follows up with patients.
+### One scheduling workflow for 10 dental clinics
 
-### Operational risk monitoring with SAP
+I connected a WhatsApp agent to the clinics’ ERP. When a patient chooses a clinic, the agent checks that location’s calendar in real time and books an available slot. A central team reviews bookings, handles exceptions and follows up with patients.
 
-I replaced a spreadsheet that an analyst maintained by hand with an AI agent and an interactive risk map. The system runs on the client’s infrastructure and **syncs data in both directions with SAP**.
+### An operational risk map with two-way SAP integration
+
+An analyst used to maintain the risk register in a spreadsheet. I built an AI agent and an interactive map that replaced that manual process. Both run on the client’s infrastructure, with changes synchronized between the application and SAP.
 
 ## Engineering toolkit
 
-![Java, JavaScript, Node.js, Next.js, Supabase, Docker and GitHub Actions](https://skillicons.dev/icons?i=java,js,nodejs,nextjs,supabase,docker,githubactions&theme=dark)
+![Java, JavaScript, Node.js, Next.js, Git, PostgreSQL, Supabase, Docker, GitHub Actions and Linux](https://skillicons.dev/icons?i=java,js,nodejs,nextjs,git,postgres,supabase,docker,githubactions,linux&perline=5&theme=dark)
 
-| Area | Tools |
+| Area | Technologies |
 | --- | --- |
-| Application development | Java, JavaScript, Node.js, Next.js, Supabase |
-| Automation and integration | MCP, REST APIs, webhooks, WhatsApp Cloud API, n8n |
-| Infrastructure and delivery | Docker, GitHub Actions |
+| Application development | Java, JavaScript, Node.js, Next.js |
+| Data | PostgreSQL, Supabase |
+| AI and integrations | MCP, REST APIs, webhooks, WhatsApp Cloud API, n8n |
+| Infrastructure and delivery | Git, Linux, Docker, GitHub Actions |
 
 ## Contact
 
-Based in Brazil (UTC−3), I’m open to remote engineering roles in applied AI and enterprise integrations.
-
-[joel02neto@gmail.com](mailto:joel02neto@gmail.com) · [Jato](https://jatohub.com)
+For roles or projects involving AI agents, backend systems or enterprise integrations, reach me at [joel02neto@gmail.com](mailto:joel02neto@gmail.com).
