@@ -1,6 +1,6 @@
 ![Joel Gouvêa · Applied AI Engineer](./banner.png)
 
-I build AI agents that book appointments, update business records and help teams track operational risks. I founded [Jato](https://jatohub.com) in Brazil, where my team and I build and run these systems.
+I’m an applied AI engineer and founder of [Jato](https://jatohub.com). I build AI agents and the backend services that connect them to scheduling, finance and operations systems.
 
 | 30+ companies | 10 clinics | 10,000+ messages/month |
 | :--- | :--- | :--- |
@@ -8,37 +8,27 @@ I build AI agents that book appointments, update business records and help teams
 
 ## Selected work
 
-### From a WhatsApp message to a booked appointment
+### MCP server for Jato’s ERP and CRM
 
-I connected WhatsApp and Chatwoot to Dentalis across **10 dental clinics**. The agent checks each clinic’s live calendar and books an available slot. A central team reviews bookings, handles exceptions and follows up with patients.
+I built a **Model Context Protocol (MCP) server** that lets AI agents query project, sales and finance records and update them through tools exposed by our internal platform.
 
-`WhatsApp` `Chatwoot` `Evolution API` `Dentalis`
+### Appointment scheduling across 10 dental clinics
 
-### Giving AI agents access to our ERP and CRM
+I integrated a WhatsApp agent with the clinics’ existing ERP. The agent checks live availability at the selected clinic and books the appointment. A central team reviews bookings, handles exceptions and follows up with patients.
 
-I built a **Model Context Protocol (MCP) server** for Jato’s internal platform. It exposes tools that let agents look up project, sales and finance records and act on them directly in the ERP and CRM.
+### Operational risk monitoring with SAP
 
-`MCP` `ERP` `CRM`
-
-### Replacing a manual risk register with an interactive map
-
-An analyst used to maintain a spreadsheet of operational risks for an industrial utilities team. I built an AI agent and an interactive risk map that replaced that workflow. The system runs on the client’s infrastructure and **syncs data both ways with SAP**.
-
-`SAP` `API integration` `Self-hosted deployment`
+I replaced a spreadsheet that an analyst maintained by hand with an AI agent and an interactive risk map. The system runs on the client’s infrastructure and **syncs data in both directions with SAP**.
 
 ## Engineering toolkit
 
-![JavaScript, Node.js, Next.js, Supabase, Docker and GitHub Actions](https://skillicons.dev/icons?i=js,nodejs,nextjs,supabase,docker,githubactions&theme=dark)
+![Java, JavaScript, Node.js, Next.js, Supabase, Docker and GitHub Actions](https://skillicons.dev/icons?i=java,js,nodejs,nextjs,supabase,docker,githubactions&theme=dark)
 
 | Area | Tools |
 | --- | --- |
-| Application development | JavaScript, Node.js, Next.js, Supabase |
-| Automation and integration | n8n, MCP, REST APIs, webhooks, WhatsApp Cloud API |
-| Infrastructure and delivery | Docker, GitHub Actions, Portainer |
-
-## GitHub activity
-
-[Public repositories](https://github.com/joelgouvea?tab=repositories) · [Contribution history](https://github.com/joelgouvea?tab=overview)
+| Application development | Java, JavaScript, Node.js, Next.js, Supabase |
+| Automation and integration | MCP, REST APIs, webhooks, WhatsApp Cloud API, n8n |
+| Infrastructure and delivery | Docker, GitHub Actions |
 
 ## Contact
 
