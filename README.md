@@ -22,7 +22,7 @@ An analyst used to maintain an industrial site’s risk register by hand. I buil
 
 ## Engineering toolkit
 
-![Python, TypeScript, Java, Node.js, Next.js, PostgreSQL, Supabase, Docker, GitHub Actions and Linux](https://skillicons.dev/icons?i=py,ts,java,nodejs,nextjs,postgres,supabase,docker,githubactions,linux&perline=5&theme=dark)
+![Python, TypeScript, Java, Node.js, Next.js, Git, PostgreSQL, Docker, GitHub Actions and Linux](https://skillicons.dev/icons?i=py,ts,java,nodejs,nextjs,git,postgres,docker,githubactions,linux&perline=5&theme=dark)
 
 | Area | Technologies |
 | --- | --- |
