@@ -1,4 +1,4 @@
-![Joel Gouvêa · AI Engineer](./banner.png)
+![Joel Gouvêa · AI Engineer](./joel-gouvea-grid-c95a1ce9.png)
 
 I build AI agents that help teams book appointments, update ERP records and manage operational risks.
 
